@@ -1,0 +1,6 @@
+numpy==2.3.4
+torch==2.5.1
+transformers==4.28.1
+datasets==2.21.0
+fastNLP==0.6.0
+scikit-learn==1.8.0
